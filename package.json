@@ -1,0 +1,10 @@
+{
+  "name": "orchestrator-oauth2-node-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check app.js && node --test"
+  }
+}

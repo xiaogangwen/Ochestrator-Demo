@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^ls -la && node --check app\\.js$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
